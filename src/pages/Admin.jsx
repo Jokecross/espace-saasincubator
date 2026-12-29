@@ -270,7 +270,7 @@ function Invitations({ admin }) {
  * `prochaines_etapes`, une seule ligne). Le texte d'une offre change plus
  * souvent que le code : il se modifie ici.
  *
- * [À VALIDER avec le client : à quel moment et comment]. Aucun prix, aucun
+ * Aucun prix, aucun
  * chiffre de revenus, aucune promesse de gain dans ces champs.
  */
 function Accompagnement() {
@@ -321,8 +321,7 @@ function Accompagnement() {
       <p className="text-sm">
         La carte « Accompagnement » de l'accueil des élèves. Elle n'apparaît
         qu'une fois <b className="text-navy">tous les jours du parcours ouverts</b>, ou
-        tous les modules de leur formule vus.{' '}
-        <span className="todo">[À VALIDER avec le client : à quel moment et comment]</span>
+        tous les modules de leur formule vus.
       </p>
       <p className="text-xs text-muted">
         Pas de prix, pas de chiffre de revenus, pas de promesse de gain.
@@ -357,7 +356,7 @@ function Accompagnement() {
         </div>
         <div className="min-w-64 flex-[2]">
           <span className="eyebrow">Lien</span>
-          <input className="field mt-1.5" placeholder="[À FOURNIR] https://…" {...champ('cta_url')} />
+          <input className="field mt-1.5" placeholder="https://…" {...champ('cta_url')} />
         </div>
       </div>
       <div>

@@ -7,7 +7,7 @@ import VideoRessource from '../components/VideoRessource.jsx'
 /**
  * « Outils et ressources » : les vidéos et les fichiers de la formation
  * (table `resources`), puis les outils recommandés (table `tools`, à
- * commencer par Base44). [À FOURNIR : les liens de Thomas]
+ * commencer par Base44).
  *
  * Les fichiers sont dans un seau privé : on demande une adresse signée au
  * moment du clic, valable une heure.
@@ -108,7 +108,7 @@ export default function Outils() {
       )}
 
       {!videos.length && !fichiers.length && !tools.length && (
-        <p className="mt-6"><span className="todo">[À FOURNIR : les outils et ressources, depuis le back-office]</span></p>
+        <p className="mt-6 text-sm text-muted">Tes outils et tes ressources arrivent bientôt ici.</p>
       )}
 
       {!!tools.length && (

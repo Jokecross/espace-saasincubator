@@ -199,7 +199,6 @@ export default function Lesson() {
                           <Icone nom="lecture" taille={15} />
                         </span>
                         <span className="text-[15px] font-semibold text-navy">La vidéo de cette leçon arrive bientôt</span>
-                        <span className="todo">[À FOURNIR : la vidéo n'est pas encore déposée]</span>
                       </>
                     ) : (
                       <span className="text-sm text-muted">{error || 'Préparation de la vidéo…'}</span>

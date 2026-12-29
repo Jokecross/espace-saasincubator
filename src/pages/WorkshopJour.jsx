@@ -15,7 +15,7 @@ import { CANDIDATURE_ACTIVE, FORMATEUR, JOURS_WORKSHOP, OUTIL } from '../lib/mar
  * vidéo du jour (au jour 0 : les vidéos d'introduction) ; les étapes, les
  * prompts et « À vérifier » SEULEMENT si le back-office en contient (le
  * workshop de Thomas est à fournir : rien de vide ne s'affiche, un repère
- * [À FOURNIR] le dit) ; « J'ai terminé » ; puis le jour suivant.
+ * court message le dit) ; « J'ai terminé » ; puis le jour suivant.
  *
  * Tout le contenu vient de la base (`mon_workshop`), qui ne le renvoie que
  * pour un jour ouvert. La vidéo « module:N » est la leçon du module N : le
@@ -199,7 +199,7 @@ export default function WorkshopJour() {
             </section>
           ) : !etapes.length && !prompts.length ? (
             <p data-jour-vide className="mt-6">
-              <span className="todo">[À FOURNIR : le contenu de ce jour (workshop de Thomas)]</span>
+              <span className="text-sm text-muted">Le contenu de ce jour arrive bientôt.</span>
             </p>
           ) : null}
 

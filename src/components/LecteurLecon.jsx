@@ -63,7 +63,6 @@ export default function LecteurLecon({ lessonId, titre, onFin }) {
             {/pas encore de contenu/.test(erreur) ? (
               <>
                 <span className="text-[15px] font-semibold text-navy">La vidéo arrive bientôt</span>
-                <span className="todo">[À FOURNIR : la vidéo n'est pas encore déposée]</span>
               </>
             ) : (
               <span className="text-sm text-muted">{erreur || 'Préparation de la vidéo…'}</span>

@@ -15,3 +15,8 @@ dist-demo
 
 # Les vidéos des modules : déposées dans le seau Supabase, jamais dans le dépôt.
 videos-modules/
+A-COMPLETER.md
+README.md
+scripts
+supabase
+.env.example

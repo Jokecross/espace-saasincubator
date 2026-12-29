@@ -6,7 +6,7 @@ import { ACCOMPAGNEMENT } from '../lib/marque'
 /**
  * La proposition de rejoindre l'accompagnement de Thomas.
  *
- * [À VALIDER avec le client : à quel moment et comment]. Aujourd'hui, elle
+ * Aujourd'hui, elle
  * n'apparaît qu'une fois l'essentiel reçu : tous les jours du parcours ouverts,
  * ou tous les modules de la formule vus. Avant, une offre mise en avant au
  * milieu du programme donnerait une cible à l'objection « où est le piège ? ».
@@ -55,9 +55,7 @@ export default function CarteAccompagnement({ visible }) {
             {offre.cta_libelle}
             <Icone nom="fleche" taille={18} />
           </a>
-        ) : (
-          <span className="todo">[À FOURNIR : lien de l'accompagnement]</span>
-        )}
+        ) : null}
         {offre.note && (
           <span className={aRemplir(offre.note) ? 'todo' : 'text-sm text-muted'}>{offre.note}</span>
         )}
@@ -76,5 +74,5 @@ const DEFAUT = {
   texte: ACCOMPAGNEMENT.texte,
   cta_libelle: ACCOMPAGNEMENT.bouton,
   cta_url: ACCOMPAGNEMENT.lien,
-  note: '[À VALIDER avec le client : à quel moment et comment]',
+  note: '',
 }

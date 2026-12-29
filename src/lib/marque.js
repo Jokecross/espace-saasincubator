@@ -53,7 +53,7 @@ export const LIVES = {
 export const ACCOMPAGNEMENT = {
   eyebrow: `Accompagnement · ${MARQUE}`,
   titre: `La suite avec ${FORMATEUR}`,
-  texte: "[À FOURNIR : ce que contient l'accompagnement, en deux ou trois phrases]",
+  texte: 'Tu as terminé ton parcours. Découvre comment aller plus loin avec nous.',
   bouton: "Découvrir l'accompagnement",
   lien: '',
 }
